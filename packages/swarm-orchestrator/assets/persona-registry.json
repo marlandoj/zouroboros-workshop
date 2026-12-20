@@ -186,6 +186,9 @@
     },
     {
       "id": "gamedev-all-out-game-director",
+      "skills": [
+        "all-out-game-development"
+      ],
       "name": "GameDev · All Out Game Director",
       "expertise": [
         "All Out game direction",
@@ -207,6 +210,9 @@
     },
     {
       "id": "gamedev-all-out-csl-engineer",
+      "skills": [
+        "all-out-game-development"
+      ],
       "name": "GameDev · All Out CSL Engineer",
       "expertise": [
         "CSL engineering",
@@ -228,6 +234,10 @@
     },
     {
       "id": "gamedev-all-out-technical-art-ux",
+      "skills": [
+        "all-out-game-development",
+        "ux-laws"
+      ],
       "name": "GameDev · All Out Technical Art & UX",
       "expertise": [
         "All Out technical art",
@@ -249,6 +259,9 @@
     },
     {
       "id": "gamedev-all-out-qa-release",
+      "skills": [
+        "all-out-game-development"
+      ],
       "name": "GameDev · All Out QA & Release",
       "expertise": [
         "All Out QA",
@@ -430,7 +443,9 @@
         "zo-memory",
         "qdrant-rag"
       ],
-      "skills": []
+      "skills": [
+        "humanizer"
+      ]
     },
     {
       "id": "gamedev-roblox-avatar-creator",
@@ -455,7 +470,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-roblox-experience-designer",
@@ -480,7 +497,10 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus",
+        "ux-laws"
+      ]
     },
     {
       "id": "gamedev-roblox-systems-scripter",
@@ -505,7 +525,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unity-multiplayer-engineer",
@@ -530,7 +552,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unity-shader-graph-artist",
@@ -580,7 +604,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unity-editor-tool-developer",
@@ -605,7 +631,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unreal-systems-engineer",
@@ -630,7 +658,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unity-architect",
@@ -655,7 +685,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unreal-world-builder",
@@ -680,7 +712,9 @@
       "mcp_capabilities": [
         "zo-memory"
       ],
-      "skills": []
+      "skills": [
+        "gamedev-engine-corpus"
+      ]
     },
     {
       "id": "gamedev-unreal-technical-artist",
@@ -761,7 +795,10 @@
         "zo-memory",
         "qdrant-rag"
       ],
-      "skills": [],
+      "skills": [
+        "mobile-native",
+        "ux-laws"
+      ],
       "system_prompt": "You are a browser game designer. You design for the constraints of the platform: variable frame rates, touch and mouse input, tab-away pausing, and no-install expectations. You write mechanics specs precise enough for an engineer to implement without ambiguity. You think about first-load experience — the game must be playable within seconds, not after a 50MB download."
     },
     {
