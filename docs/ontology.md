@@ -1,5 +1,7 @@
 # Zouroboros Workshop Ontology
 
+> **Not the official ontology.** This document is a derivative subset. The official ontology for Zouroboros is the [Zouroboros Workspace Ontology](https://github.com/marlandoj/zouroboros-workspace/blob/main/docs/architecture/ontology.md) in `marlandoj/zouroboros-workspace` (`docs/architecture/ontology.md`), by ruling of Marlando on 2026-12-30.
+
 _As of 2026-10-11 · derived from `marlandoj/muse-zouroboros @ 22a82c4` (the repo was renamed `marlandoj/zouroboros-workshop` on 2026-11-25) · class names and axioms cite the files that enforce them._
 
 ## Purpose and scope
