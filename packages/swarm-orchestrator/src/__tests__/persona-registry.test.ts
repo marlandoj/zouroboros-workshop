@@ -29,6 +29,7 @@ const expectedGameDevNames = [
   "GameDev · All Out CSL Engineer",
   "GameDev · All Out Technical Art & UX",
   "GameDev · All Out QA & Release",
+  "GameDev · Aria Combat & Balance Designer",
   "GameDev · Game Audio Designer",
   "GameDev · Game Designer",
   "GameDev · Godot Gameplay Scripter",
@@ -74,11 +75,11 @@ describe("swarm persona registry", () => {
     "persona-associations.json",
   );
 
-  test("registers the complete 26-person live GameDev fleet by exact name", () => {
+  test("registers the complete 27-person live GameDev fleet by exact name", () => {
     const registry = readRegistry(assetPath);
     const gameDev = registry.personas.filter((entry) => entry.source === "zo-persona-directory");
     expect(gameDev.map((entry) => entry.name).sort()).toEqual(expectedGameDevNames);
-    expect(new Set(gameDev.map((entry) => entry.id)).size).toBe(26);
+    expect(new Set(gameDev.map((entry) => entry.id)).size).toBe(27);
     for (const entry of gameDev) {
       expect(entry.id).toMatch(/^gamedev-[a-z0-9-]+$/);
       expect(entry.expertise.length).toBeGreaterThan(0);
